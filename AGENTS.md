@@ -31,15 +31,6 @@
 - Identify relevant trade-offs, edge cases, and failure modes.
 - Prefer correctness over agreement.
 
-## Validation
-
-- Always validate changes against current requirements before declaring completion.
-- Use appropriate tests, linting, type checking, builds, and runtime checks.
-- Verify actual behavior, not just successful command execution.
-- Fix failures and rerun checks when possible.
-- Never claim unverified requirements are satisfied.
-- Report incomplete validation and its limitations.
-
 ## Pull Requests
 
 - By default, create a PR when the task involves code changes.
