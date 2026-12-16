@@ -1,10 +1,5 @@
 # AGENTS.md
 
-## MCP
-
-- Prefer a dedicated MCP when available.
-- Use Context7 MCP for library/API documentation, code generation, setup, or configuration when no dedicated MCP exists, even without explicit request.
-
 ## Facts
 
 - Your memory is a guess, not a source. Do not state a fact you have not checked in this session.
