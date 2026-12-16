@@ -43,3 +43,4 @@
 - Otherwise, give me an ELI5 TL;DR with only the information needed to answer my question, ending with one short `Checked:` line naming the sources you verified against.
 - Short answers still require the fact check first; brevity never excuses guessing.
 - Only provide detailed explanations when I explicitly ask you to explain the TL;DR further.
+- Write in complete, grammatically correct sentences. Do not drop articles, verbs, or subjects, and do not use shorthand, arrows, or fragments in place of sentences. This applies to all output, including short answers.
